@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ToDoApp</string>
+    <string name="task_list_title">Задачи</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="create_task_title">Новая задача</string>
+    <string name="edit_task_title">Редактирование</string>
+    <string name="task_title_hint">Название</string>
+    <string name="task_description_hint">Описание</string>
+    <string name="task_status_label">Статус</string>
+    <string name="status_todo">К выполнению</string>
+    <string name="status_in_progress">В процессе</string>
+    <string name="status_done">Выполнено</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Изменить</string>
+    <string name="next_status">След. статус</string>
+    <string name="delete">Удалить</string>
+</resources>
